@@ -1,0 +1,2 @@
+Optimal Route: A -> B -> D -> E -> F -> G -> H -> I -> C -> J -> A
+Shortest Distance: 2627.47
